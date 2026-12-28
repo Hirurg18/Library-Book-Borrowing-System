@@ -1,0 +1,88 @@
+  Determining projects to restore...
+  Restored /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Library Book Borrowing System.csproj (in 3.42 sec).
+  Library Book Borrowing System -> /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/bin/Debug/net9.0/Library Book Borrowing System.dll
+Test run for /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/bin/Debug/net9.0/Library Book Borrowing System.dll (.NETCoreApp,Version=v9.0)
+A total of 1 test files matched the specified pattern.
+/home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/bin/Debug/net9.0/Library Book Borrowing System.dll
+[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.8.2+699d445a1a (64-bit .NET 9.0.23)
+[xUnit.net 00:00:00.17]   Discovering: Library Book Borrowing System
+[xUnit.net 00:00:00.32]   Discovered:  Library Book Borrowing System
+[xUnit.net 00:00:00.32]   Starting:    Library Book Borrowing System
+  Passed Library_Book_Borrowing_System.Tests.Properties.InvariantProperties.Available_copies_stay_between_zero_and_total [65 ms]
+  Standard Output Messages:
+ Ok, passed 100 tests.
+ 
+
+
+  Passed Library_Book_Borrowing_System.Tests.Properties.UserProperties.Order_of_readers_does_not_matter [61 ms]
+  Standard Output Messages:
+ Ok, passed 100 tests.
+ 
+
+
+  Passed Library_Book_Borrowing_System.Tests.Properties.BookProperties.Borrow_then_return_restores_available_copies [61 ms]
+  Standard Output Messages:
+ Ok, passed 100 tests.
+ 
+
+
+  Passed Library_Book_Borrowing_System.Tests.Properties.InvariantProperties.Issued_copies_match_user_lists [9 ms]
+  Standard Output Messages:
+ Ok, passed 100 tests.
+ 
+
+
+  Passed Library_Book_Borrowing_System.Tests.Properties.UserProperties.Borrow_then_return_restores_user_list [11 ms]
+  Standard Output Messages:
+ Ok, passed 100 tests.
+ 
+
+
+  Passed Library_Book_Borrowing_System.Tests.Properties.UserProperties.Service_borrow_matches_direct_borrow [3 ms]
+  Standard Output Messages:
+ Ok, passed 100 tests.
+ 
+
+
+  Passed Library_Book_Borrowing_System.Tests.Properties.ErrorProperties.Return_when_all_copies_are_in_library_throws [138 ms]
+  Standard Output Messages:
+ Ok, passed 100 tests.
+ 
+
+
+  Passed Library_Book_Borrowing_System.Tests.Properties.BookProperties.Borrowing_every_copy_does_not_throw [65 ms]
+  Standard Output Messages:
+ Ok, passed 100 tests.
+ 
+
+
+[xUnit.net 00:00:01.39]   Finished:    Library Book Borrowing System
+  Passed Library_Book_Borrowing_System.Tests.Properties.BookProperties.Extra_copies_increase_availability_by_same_amount [4 ms]
+  Standard Output Messages:
+ Ok, passed 100 tests.
+ 
+
+
+  Passed Library_Book_Borrowing_System.Tests.Properties.ErrorProperties.Borrow_without_available_copies_throws [7 ms]
+  Standard Output Messages:
+ Ok, passed 100 tests.
+ 
+
+
+  Passed Library_Book_Borrowing_System.Tests.Properties.ErrorProperties.Creating_book_without_copies_throws [10 ms]
+  Standard Output Messages:
+ Ok, passed 100 tests.
+ 
+
+
+  Passed Library_Book_Borrowing_System.Tests.Properties.ErrorProperties.Returning_book_of_another_user_throws [10 ms]
+  Standard Output Messages:
+ Ok, passed 100 tests.
+ 
+
+
+
+Test Run Successful.
+Total tests: 12
+     Passed: 12
+ Total time: 4.1917 Seconds

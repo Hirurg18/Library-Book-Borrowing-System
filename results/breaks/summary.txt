@@ -1,0 +1,11 @@
+01 | Domain/Book.cs | if (AvailableCopies == 0) -> if (false) | Available_copies_stay_between_zero_and_total, Borrow_without_available_copies_throws
+02 | Domain/Book.cs | if (AvailableCopies == TotalCopies) -> if (false) | Available_copies_stay_between_zero_and_total, Return_when_all_copies_are_in_library_throws
+03 | Domain/Book.cs | AvailableCopies++; -> (видалено) | Borrow_then_return_restores_available_copies
+04 | Domain/Book.cs | if (copies < 1) -> if (copies < 0) | Creating_book_without_copies_throws
+05 | Domain/Book.cs | if (AvailableCopies == 0) -> if (AvailableCopies <= 1) | Borrow_then_return_restores_available_copies, Borrow_then_return_restores_user_list, Borrow_without_available_copies_throws, Borrowing_every_copy_does_not_throw, Extra_copies_increase_availability_by_same_amount, Order_of_readers_does_not_matter, Returning_book_of_another_user_throws, Service_borrow_matches_direct_borrow
+06 | Domain/Book.cs | AvailableCopies = copies; -> AvailableCopies = Math.Min(copies, 5); | Borrow_without_available_copies_throws, Borrowing_every_copy_does_not_throw, Extra_copies_increase_availability_by_same_amount, Issued_copies_match_user_lists, Return_when_all_copies_are_in_library_throws
+07 | Domain/LibraryService.cs | if (!user.BorrowedIsbns.Contains(isbn)) -> if (false) | Returning_book_of_another_user_throws
+08 | Domain/LibraryService.cs | book.Borrow(); -> user.BorrowedIsbns.Add(isbn); book.Borrow(); user.BorrowedIsbns.Remove(isbn); | Issued_copies_match_user_lists
+09 | Domain/LibraryService.cs | book.Borrow(); -> (видалено) | Borrow_then_return_restores_user_list, Issued_copies_match_user_lists, Service_borrow_matches_direct_borrow
+10 | Domain/LibraryService.cs | user.BorrowedIsbns.Remove(isbn); -> (видалено) | Borrow_then_return_restores_user_list
+11 | Domain/LibraryService.cs | user.BorrowedIsbns.Add(isbn); -> if (book.AvailableCopies > 0) user.BorrowedIsbns.Add(isbn); | Borrow_then_return_restores_user_list, Issued_copies_match_user_lists, Order_of_readers_does_not_matter, Returning_book_of_another_user_throws

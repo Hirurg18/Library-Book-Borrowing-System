@@ -1,0 +1,428 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  Library Book Borrowing System -> /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/bin/Debug/net9.0/Library Book Borrowing System.dll
+Test run for /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/bin/Debug/net9.0/Library Book Borrowing System.dll (.NETCoreApp,Version=v9.0)
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.8.2+699d445a1a (64-bit .NET 9.0.23)
+[xUnit.net 00:00:00.04]   Discovering: Library Book Borrowing System
+[xUnit.net 00:00:00.06]   Discovered:  Library Book Borrowing System
+[xUnit.net 00:00:00.06]   Starting:    Library Book Borrowing System
+[xUnit.net 00:00:01.42]       FsCheck.Xunit.PropertyFailedException : 
+[xUnit.net 00:00:01.42]       Falsifiable, after 42 tests (0 shrinks) (3767653726371040836,15693549920656863167). 
+[xUnit.net 00:00:01.42]       Last step was invoked with size of 100 and seed of (4127248931895411038,17740751026735370693).
+[xUnit.net 00:00:01.42]       Replay directly at failing step with (4127248931895411038,17740751026735370693,100).
+[xUnit.net 00:00:01.42]       Original:
+[xUnit.net 00:00:01.42]       (Library_Book_Borrowing_System.Domain.Book,
+[xUnit.net 00:00:01.42]        Library_Book_Borrowing_System.Domain.User,
+[xUnit.net 00:00:01.42]        Library_Book_Borrowing_System.Domain.User)
+[xUnit.net 00:00:01.42]       
+[xUnit.net 00:00:01.42]       ---- System.InvalidOperationException : No copies available
+[xUnit.net 00:00:01.42]       Stack Trace:
+[xUnit.net 00:00:01.42]         
+[xUnit.net 00:00:01.42]         ----- Inner Stack Trace -----
+[xUnit.net 00:00:01.42]         /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Domain/Book.cs(30,0): at Library_Book_Borrowing_System.Domain.Book.Borrow()
+[xUnit.net 00:00:01.42]         /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Domain/LibraryService.cs(23,0): at Library_Book_Borrowing_System.Domain.LibraryService.BorrowBook(Guid userId, String isbn)
+[xUnit.net 00:00:01.42]         /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Tests/Properties/UserProperties.cs(74,0): at Library_Book_Borrowing_System.Tests.Properties.UserProperties.BorrowInOrder(Book book, String earlierName, String laterName)
+[xUnit.net 00:00:01.42]         /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Tests/Properties/UserProperties.cs(37,0): at Library_Book_Borrowing_System.Tests.Properties.UserProperties.Order_of_readers_does_not_matter(Book source, User first, User second)
+[xUnit.net 00:00:01.42]            at InvokeStub_UserProperties.Order_of_readers_does_not_matter(Object, Span`1)
+[xUnit.net 00:00:01.42]            at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+[xUnit.net 00:00:01.42]         --- End of stack trace from previous location ---
+[xUnit.net 00:00:01.42]         C:\Users\kurts\Projects\FsCheck\src\FsCheck\Runner.fs(595,0): at FsCheck.Runner.invokeAndThrowInner@592-1.Invoke(Object[] o)
+[xUnit.net 00:00:01.42]         D:\workspace\_work\1\s\src\fsharp\FSharp.Core\reflect.fs(986,0): at <StartupCode$FSharp-Core>.$Reflect.Invoke@986-4.Invoke(T1 inp)
+[xUnit.net 00:00:01.42]            at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+[xUnit.net 00:00:01.42]            at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+[xUnit.net 00:00:01.42]            at System.Lazy`1.CreateValue()
+[xUnit.net 00:00:01.42]         C:\Users\kurts\Projects\FsCheck\src\FsCheck\Testable.fs(156,0): at FsCheck.Testable.Prop.safeForce[a](Lazy`1 body)
+[xUnit.net 00:00:01.43]       FsCheck.Xunit.PropertyFailedException : 
+[xUnit.net 00:00:01.43]       Falsifiable, after 1 test (0 shrinks) (11042094156970089947,14623580285362186669). 
+[xUnit.net 00:00:01.43]       Last step was invoked with size of 2 and seed of (3187282946424493490,12625368721994128631):
+[xUnit.net 00:00:01.43]       Original:
+[xUnit.net 00:00:01.43]       Library_Book_Borrowing_System.Domain.Book
+[xUnit.net 00:00:01.43]       
+[xUnit.net 00:00:01.43]       ---- System.InvalidOperationException : No copies available
+[xUnit.net 00:00:01.43]       Stack Trace:
+[xUnit.net 00:00:01.43]         
+[xUnit.net 00:00:01.43]         ----- Inner Stack Trace -----
+[xUnit.net 00:00:01.43]         /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Domain/Book.cs(30,0): at Library_Book_Borrowing_System.Domain.Book.Borrow()
+[xUnit.net 00:00:01.43]         /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Tests/Properties/ErrorProperties.cs(34,0): at Library_Book_Borrowing_System.Tests.Properties.ErrorProperties.Borrow_without_available_copies_throws(Book source)
+[xUnit.net 00:00:01.43]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+[xUnit.net 00:00:01.43]            at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+[xUnit.net 00:00:01.43]         --- End of stack trace from previous location ---
+[xUnit.net 00:00:01.43]         C:\Users\kurts\Projects\FsCheck\src\FsCheck\Runner.fs(595,0): at FsCheck.Runner.invokeAndThrowInner@592-1.Invoke(Object[] o)
+[xUnit.net 00:00:01.43]         D:\workspace\_work\1\s\src\fsharp\FSharp.Core\reflect.fs(986,0): at <StartupCode$FSharp-Core>.$Reflect.Invoke@986-4.Invoke(T1 inp)
+[xUnit.net 00:00:01.43]            at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+[xUnit.net 00:00:01.43]            at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+[xUnit.net 00:00:01.43]            at System.Lazy`1.CreateValue()
+[xUnit.net 00:00:01.43]         C:\Users\kurts\Projects\FsCheck\src\FsCheck\Testable.fs(156,0): at FsCheck.Testable.Prop.safeForce[a](Lazy`1 body)
+[xUnit.net 00:00:01.43]       FsCheck.Xunit.PropertyFailedException : 
+[xUnit.net 00:00:01.43]       Falsifiable, after 1 test (0 shrinks) (15887810198509353013,12376361903402247225). 
+[xUnit.net 00:00:01.43]       Last step was invoked with size of 2 and seed of (16354910055231527594,197154258916344243):
+[xUnit.net 00:00:01.43]       Original:
+[xUnit.net 00:00:01.43]       (Library_Book_Borrowing_System.Domain.Book, [||])
+[xUnit.net 00:00:01.43]       
+[xUnit.net 00:00:01.43]       ---- System.InvalidOperationException : No copies available
+[xUnit.net 00:00:01.43]       Stack Trace:
+[xUnit.net 00:00:01.43]         
+[xUnit.net 00:00:01.43]         ----- Inner Stack Trace -----
+[xUnit.net 00:00:01.43]         /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Domain/Book.cs(30,0): at Library_Book_Borrowing_System.Domain.Book.Borrow()
+[xUnit.net 00:00:01.43]         /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Tests/Properties/BookProperties.cs(22,0): at Library_Book_Borrowing_System.Tests.Properties.BookProperties.Borrow_then_return_restores_available_copies(Book source, Boolean[] history)
+[xUnit.net 00:00:01.43]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+[xUnit.net 00:00:01.43]            at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+[xUnit.net 00:00:01.43]         --- End of stack trace from previous location ---
+[xUnit.net 00:00:01.43]         C:\Users\kurts\Projects\FsCheck\src\FsCheck\Runner.fs(595,0): at FsCheck.Runner.invokeAndThrowInner@592-1.Invoke(Object[] o)
+[xUnit.net 00:00:01.43]         D:\workspace\_work\1\s\src\fsharp\FSharp.Core\reflect.fs(986,0): at <StartupCode$FSharp-Core>.$Reflect.Invoke@986-4.Invoke(T1 inp)
+[xUnit.net 00:00:01.43]            at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+[xUnit.net 00:00:01.43]            at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+[xUnit.net 00:00:01.43]            at System.Lazy`1.CreateValue()
+[xUnit.net 00:00:01.43]         C:\Users\kurts\Projects\FsCheck\src\FsCheck\Testable.fs(156,0): at FsCheck.Testable.Prop.safeForce[a](Lazy`1 body)
+[xUnit.net 00:00:01.43]       FsCheck.Xunit.PropertyFailedException : 
+[xUnit.net 00:00:01.43]       Falsifiable, after 1 test (0 shrinks) (8372749829120938861,8258102349140630761). 
+[xUnit.net 00:00:01.43]       Last step was invoked with size of 2 and seed of (16423412755713168227,7028727383522928681):
+[xUnit.net 00:00:01.43]       Original:
+[xUnit.net 00:00:01.43]       (Library_Book_Borrowing_System.Domain.Book,
+[xUnit.net 00:00:01.43]        Library_Book_Borrowing_System.Domain.User, [||])
+[xUnit.net 00:00:01.43]       
+[xUnit.net 00:00:01.43]       ---- System.InvalidOperationException : No copies available
+[xUnit.net 00:00:01.43]       Stack Trace:
+[xUnit.net 00:00:01.43]         
+[xUnit.net 00:00:01.43]         ----- Inner Stack Trace -----
+[xUnit.net 00:00:01.43]         /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Domain/Book.cs(30,0): at Library_Book_Borrowing_System.Domain.Book.Borrow()
+[xUnit.net 00:00:01.43]         /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Domain/LibraryService.cs(23,0): at Library_Book_Borrowing_System.Domain.LibraryService.BorrowBook(Guid userId, String isbn)
+[xUnit.net 00:00:01.43]         /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Tests/Properties/UserProperties.cs(22,0): at Library_Book_Borrowing_System.Tests.Properties.UserProperties.Borrow_then_return_restores_user_list(Book source, User reader, String[] otherIsbns)
+[xUnit.net 00:00:01.43]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+[xUnit.net 00:00:01.43]            at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+[xUnit.net 00:00:01.43]         --- End of stack trace from previous location ---
+[xUnit.net 00:00:01.43]         C:\Users\kurts\Projects\FsCheck\src\FsCheck\Runner.fs(595,0): at FsCheck.Runner.invokeAndThrowInner@592-1.Invoke(Object[] o)
+[xUnit.net 00:00:01.43]         D:\workspace\_work\1\s\src\fsharp\FSharp.Core\reflect.fs(986,0): at <StartupCode$FSharp-Core>.$Reflect.Invoke@986-4.Invoke(T1 inp)
+[xUnit.net 00:00:01.43]            at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+[xUnit.net 00:00:01.43]            at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+[xUnit.net 00:00:01.43]            at System.Lazy`1.CreateValue()
+[xUnit.net 00:00:01.43]         C:\Users\kurts\Projects\FsCheck\src\FsCheck\Testable.fs(156,0): at FsCheck.Testable.Prop.safeForce[a](Lazy`1 body)
+  Passed Library_Book_Borrowing_System.Tests.Properties.ErrorProperties.Return_when_all_copies_are_in_library_throws [47 ms]
+  Passed Library_Book_Borrowing_System.Tests.Properties.InvariantProperties.Available_copies_stay_between_zero_and_total [53 ms]
+  Passed Library_Book_Borrowing_System.Tests.Properties.InvariantProperties.Issued_copies_match_user_lists [14 ms]
+  Failed Library_Book_Borrowing_System.Tests.Properties.UserProperties.Order_of_readers_does_not_matter [50 ms]
+  Error Message:
+   FsCheck.Xunit.PropertyFailedException : 
+Falsifiable, after 42 tests (0 shrinks) (3767653726371040836,15693549920656863167). 
+Last step was invoked with size of 100 and seed of (4127248931895411038,17740751026735370693).
+Replay directly at failing step with (4127248931895411038,17740751026735370693,100).
+Original:
+(Library_Book_Borrowing_System.Domain.Book,
+ Library_Book_Borrowing_System.Domain.User,
+ Library_Book_Borrowing_System.Domain.User)
+
+---- System.InvalidOperationException : No copies available
+  Stack Trace:
+  
+----- Inner Stack Trace -----
+   at Library_Book_Borrowing_System.Domain.Book.Borrow() in /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Domain/Book.cs:line 30
+   at Library_Book_Borrowing_System.Domain.LibraryService.BorrowBook(Guid userId, String isbn) in /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Domain/LibraryService.cs:line 23
+   at Library_Book_Borrowing_System.Tests.Properties.UserProperties.BorrowInOrder(Book book, String earlierName, String laterName) in /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Tests/Properties/UserProperties.cs:line 74
+   at Library_Book_Borrowing_System.Tests.Properties.UserProperties.Order_of_readers_does_not_matter(Book source, User first, User second) in /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Tests/Properties/UserProperties.cs:line 37
+   at InvokeStub_UserProperties.Order_of_readers_does_not_matter(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+--- End of stack trace from previous location ---
+   at FsCheck.Runner.invokeAndThrowInner@592-1.Invoke(Object[] o) in C:\Users\kurts\Projects\FsCheck\src\FsCheck\Runner.fs:line 595
+   at <StartupCode$FSharp-Core>.$Reflect.Invoke@986-4.Invoke(T1 inp) in D:\workspace\_work\1\s\src\fsharp\FSharp.Core\reflect.fs:line 986
+   at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+   at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+   at System.Lazy`1.CreateValue()
+   at FsCheck.Testable.Prop.safeForce[a](Lazy`1 body) in C:\Users\kurts\Projects\FsCheck\src\FsCheck\Testable.fs:line 156
+  Failed Library_Book_Borrowing_System.Tests.Properties.ErrorProperties.Borrow_without_available_copies_throws [< 1 ms]
+  Error Message:
+   FsCheck.Xunit.PropertyFailedException : 
+Falsifiable, after 1 test (0 shrinks) (11042094156970089947,14623580285362186669). 
+Last step was invoked with size of 2 and seed of (3187282946424493490,12625368721994128631):
+Original:
+Library_Book_Borrowing_System.Domain.Book
+
+---- System.InvalidOperationException : No copies available
+  Stack Trace:
+  
+----- Inner Stack Trace -----
+   at Library_Book_Borrowing_System.Domain.Book.Borrow() in /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Domain/Book.cs:line 30
+   at Library_Book_Borrowing_System.Tests.Properties.ErrorProperties.Borrow_without_available_copies_throws(Book source) in /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Tests/Properties/ErrorProperties.cs:line 34
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+--- End of stack trace from previous location ---
+   at FsCheck.Runner.invokeAndThrowInner@592-1.Invoke(Object[] o) in C:\Users\kurts\Projects\FsCheck\src\FsCheck\Runner.fs:line 595
+   at <StartupCode$FSharp-Core>.$Reflect.Invoke@986-4.Invoke(T1 inp) in D:\workspace\_work\1\s\src\fsharp\FSharp.Core\reflect.fs:line 986
+   at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+   at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+   at System.Lazy`1.CreateValue()
+   at FsCheck.Testable.Prop.safeForce[a](Lazy`1 body) in C:\Users\kurts\Projects\FsCheck\src\FsCheck\Testable.fs:line 156
+  Failed Library_Book_Borrowing_System.Tests.Properties.BookProperties.Borrow_then_return_restores_available_copies [50 ms]
+  Error Message:
+   FsCheck.Xunit.PropertyFailedException : 
+Falsifiable, after 1 test (0 shrinks) (15887810198509353013,12376361903402247225). 
+Last step was invoked with size of 2 and seed of (16354910055231527594,197154258916344243):
+Original:
+(Library_Book_Borrowing_System.Domain.Book, [||])
+
+---- System.InvalidOperationException : No copies available
+  Stack Trace:
+  
+----- Inner Stack Trace -----
+   at Library_Book_Borrowing_System.Domain.Book.Borrow() in /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Domain/Book.cs:line 30
+   at Library_Book_Borrowing_System.Tests.Properties.BookProperties.Borrow_then_return_restores_available_copies(Book source, Boolean[] history) in /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Tests/Properties/BookProperties.cs:line 22
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+--- End of stack trace from previous location ---
+   at FsCheck.Runner.invokeAndThrowInner@592-1.Invoke(Object[] o) in C:\Users\kurts\Projects\FsCheck\src\FsCheck\Runner.fs:line 595
+   at <StartupCode$FSharp-Core>.$Reflect.Invoke@986-4.Invoke(T1 inp) in D:\workspace\_work\1\s\src\fsharp\FSharp.Core\reflect.fs:line 986
+   at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+   at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+   at System.Lazy`1.CreateValue()
+   at FsCheck.Testable.Prop.safeForce[a](Lazy`1 body) in C:\Users\kurts\Projects\FsCheck\src\FsCheck\Testable.fs:line 156
+  Failed Library_Book_Borrowing_System.Tests.Properties.UserProperties.Borrow_then_return_restores_user_list [2 ms]
+  Error Message:
+   FsCheck.Xunit.PropertyFailedException : 
+Falsifiable, after 1 test (0 shrinks) (8372749829120938861,8258102349140630761). 
+Last step was invoked with size of 2 and seed of (16423412755713168227,7028727383522928681):
+Original:
+(Library_Book_Borrowing_System.Domain.Book,
+ Library_Book_Borrowing_System.Domain.User, [||])
+
+---- System.InvalidOperationException : No copies available
+  Stack Trace:
+  
+----- Inner Stack Trace -----
+   at Library_Book_Borrowing_System.Domain.Book.Borrow() in /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Domain/Book.cs:line 30
+   at Library_Book_Borrowing_System.Domain.LibraryService.BorrowBook(Guid userId, String isbn) in /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Domain/LibraryService.cs:line 23
+   at Library_Book_Borrowing_System.Tests.Properties.UserProperties.Borrow_then_return_restores_user_list(Book source, User reader, String[] otherIsbns) in /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Tests/Properties/UserProperties.cs:line 22
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+--- End of stack trace from previous location ---
+   at FsCheck.Runner.invokeAndThrowInner@592-1.Invoke(Object[] o) in C:\Users\kurts\Projects\FsCheck\src\FsCheck\Runner.fs:line 595
+   at <StartupCode$FSharp-Core>.$Reflect.Invoke@986-4.Invoke(T1 inp) in D:\workspace\_work\1\s\src\fsharp\FSharp.Core\reflect.fs:line 986
+   at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+   at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+   at System.Lazy`1.CreateValue()
+   at FsCheck.Testable.Prop.safeForce[a](Lazy`1 body) in C:\Users\kurts\Projects\FsCheck\src\FsCheck\Testable.fs:line 156
+[xUnit.net 00:00:01.45]       FsCheck.Xunit.PropertyFailedException : 
+[xUnit.net 00:00:01.45]       Falsifiable, after 3 tests (0 shrinks) (1739976359074104932,6137153708525940789). 
+[xUnit.net 00:00:01.45]       Last step was invoked with size of 4 and seed of (5279120809306411642,11280650634372315221).
+[xUnit.net 00:00:01.45]       Replay directly at failing step with (5279120809306411642,11280650634372315221,4).
+[xUnit.net 00:00:01.45]       Original:
+[xUnit.net 00:00:01.45]       (Library_Book_Borrowing_System.Domain.Book,
+[xUnit.net 00:00:01.45]        Library_Book_Borrowing_System.Domain.User, [||])
+[xUnit.net 00:00:01.45]       
+[xUnit.net 00:00:01.45]       ---- System.InvalidOperationException : No copies available
+[xUnit.net 00:00:01.45]       Stack Trace:
+[xUnit.net 00:00:01.45]         
+[xUnit.net 00:00:01.45]         ----- Inner Stack Trace -----
+[xUnit.net 00:00:01.45]         /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Domain/Book.cs(30,0): at Library_Book_Borrowing_System.Domain.Book.Borrow()
+[xUnit.net 00:00:01.45]         /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Domain/LibraryService.cs(23,0): at Library_Book_Borrowing_System.Domain.LibraryService.BorrowBook(Guid userId, String isbn)
+[xUnit.net 00:00:01.45]         /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Tests/Properties/UserProperties.cs(58,0): at Library_Book_Borrowing_System.Tests.Properties.UserProperties.Service_borrow_matches_direct_borrow(Book source, User reader, Boolean[] history)
+[xUnit.net 00:00:01.45]            at InvokeStub_UserProperties.Service_borrow_matches_direct_borrow(Object, Span`1)
+[xUnit.net 00:00:01.45]            at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+[xUnit.net 00:00:01.45]         --- End of stack trace from previous location ---
+[xUnit.net 00:00:01.45]         C:\Users\kurts\Projects\FsCheck\src\FsCheck\Runner.fs(595,0): at FsCheck.Runner.invokeAndThrowInner@592-1.Invoke(Object[] o)
+[xUnit.net 00:00:01.45]         D:\workspace\_work\1\s\src\fsharp\FSharp.Core\reflect.fs(986,0): at <StartupCode$FSharp-Core>.$Reflect.Invoke@986-4.Invoke(T1 inp)
+[xUnit.net 00:00:01.45]            at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+[xUnit.net 00:00:01.45]            at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+[xUnit.net 00:00:01.45]            at System.Lazy`1.CreateValue()
+[xUnit.net 00:00:01.45]         C:\Users\kurts\Projects\FsCheck\src\FsCheck\Testable.fs(156,0): at FsCheck.Testable.Prop.safeForce[a](Lazy`1 body)
+[xUnit.net 00:00:01.45]       FsCheck.Xunit.PropertyFailedException : 
+[xUnit.net 00:00:01.45]       Falsifiable, after 1 test (0 shrinks) (18261716074701908226,12588542985067714823). 
+[xUnit.net 00:00:01.45]       Last step was invoked with size of 2 and seed of (9002263800527743317,8850623252494806081):
+[xUnit.net 00:00:01.45]       Original:
+[xUnit.net 00:00:01.45]       (Library_Book_Borrowing_System.Domain.Book,
+[xUnit.net 00:00:01.45]        Library_Book_Borrowing_System.Domain.User,
+[xUnit.net 00:00:01.45]        Library_Book_Borrowing_System.Domain.User)
+[xUnit.net 00:00:01.45]       
+[xUnit.net 00:00:01.45]       ---- System.InvalidOperationException : No copies available
+[xUnit.net 00:00:01.45]       Stack Trace:
+[xUnit.net 00:00:01.45]         
+[xUnit.net 00:00:01.45]         ----- Inner Stack Trace -----
+[xUnit.net 00:00:01.45]         /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Domain/Book.cs(30,0): at Library_Book_Borrowing_System.Domain.Book.Borrow()
+[xUnit.net 00:00:01.45]         /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Domain/LibraryService.cs(23,0): at Library_Book_Borrowing_System.Domain.LibraryService.BorrowBook(Guid userId, String isbn)
+[xUnit.net 00:00:01.45]         /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Tests/Properties/ErrorProperties.cs(61,0): at Library_Book_Borrowing_System.Tests.Properties.ErrorProperties.Returning_book_of_another_user_throws(Book source, User first, User second)
+[xUnit.net 00:00:01.45]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+[xUnit.net 00:00:01.45]            at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+[xUnit.net 00:00:01.45]         --- End of stack trace from previous location ---
+[xUnit.net 00:00:01.45]         C:\Users\kurts\Projects\FsCheck\src\FsCheck\Runner.fs(595,0): at FsCheck.Runner.invokeAndThrowInner@592-1.Invoke(Object[] o)
+[xUnit.net 00:00:01.45]         D:\workspace\_work\1\s\src\fsharp\FSharp.Core\reflect.fs(986,0): at <StartupCode$FSharp-Core>.$Reflect.Invoke@986-4.Invoke(T1 inp)
+[xUnit.net 00:00:01.45]            at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+[xUnit.net 00:00:01.45]            at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+[xUnit.net 00:00:01.45]            at System.Lazy`1.CreateValue()
+[xUnit.net 00:00:01.45]         C:\Users\kurts\Projects\FsCheck\src\FsCheck\Testable.fs(156,0): at FsCheck.Testable.Prop.safeForce[a](Lazy`1 body)
+[xUnit.net 00:00:01.46]       FsCheck.Xunit.PropertyFailedException : 
+[xUnit.net 00:00:01.46]       Falsifiable, after 1 test (0 shrinks) (12362712396470609584,3321367508327258355). 
+[xUnit.net 00:00:01.46]       Last step was invoked with size of 2 and seed of (1265980030090110529,10416077208504289779):
+[xUnit.net 00:00:01.46]       Original:
+[xUnit.net 00:00:01.46]       Library_Book_Borrowing_System.Domain.Book
+[xUnit.net 00:00:01.46]       
+[xUnit.net 00:00:01.46]       ---- Did not expect any exception, but found System.InvalidOperationException: No copies available
+[xUnit.net 00:00:01.46]          at Library_Book_Borrowing_System.Domain.Book.Borrow() in /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Domain/Book.cs:line 30
+[xUnit.net 00:00:01.46]          at Library_Book_Borrowing_System.Tests.Properties.BookProperties.<>c__DisplayClass1_0.<Borrowing_every_copy_does_not_throw>b__0() in /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Tests/Properties/BookProperties.cs:line 39
+[xUnit.net 00:00:01.46]          at FluentAssertions.Specialized.ActionAssertions.InvokeSubject()
+[xUnit.net 00:00:01.46]          at FluentAssertions.Specialized.DelegateAssertions`2.InvokeSubjectWithInterception().
+[xUnit.net 00:00:01.46]       Stack Trace:
+[xUnit.net 00:00:01.46]         
+[xUnit.net 00:00:01.46]         ----- Inner Stack Trace -----
+[xUnit.net 00:00:01.46]            at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+[xUnit.net 00:00:01.46]            at FluentAssertions.Execution.TestFrameworkProvider.Throw(String message)
+[xUnit.net 00:00:01.46]            at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+[xUnit.net 00:00:01.46]            at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)
+[xUnit.net 00:00:01.46]            at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)
+[xUnit.net 00:00:01.46]            at FluentAssertions.Execution.AssertionScope.FailWith(String message, Object[] args)
+[xUnit.net 00:00:01.46]            at FluentAssertions.Specialized.DelegateAssertionsBase`2.NotThrowInternal(Exception exception, String because, Object[] becauseArgs)
+[xUnit.net 00:00:01.46]            at FluentAssertions.Specialized.DelegateAssertions`2.NotThrow(String because, Object[] becauseArgs)
+[xUnit.net 00:00:01.46]         /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Tests/Properties/BookProperties.cs(43,0): at Library_Book_Borrowing_System.Tests.Properties.BookProperties.Borrowing_every_copy_does_not_throw(Book source)
+[xUnit.net 00:00:01.46]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+[xUnit.net 00:00:01.46]            at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+[xUnit.net 00:00:01.46]         --- End of stack trace from previous location ---
+[xUnit.net 00:00:01.46]         C:\Users\kurts\Projects\FsCheck\src\FsCheck\Runner.fs(595,0): at FsCheck.Runner.invokeAndThrowInner@592-1.Invoke(Object[] o)
+[xUnit.net 00:00:01.46]         D:\workspace\_work\1\s\src\fsharp\FSharp.Core\reflect.fs(986,0): at <StartupCode$FSharp-Core>.$Reflect.Invoke@986-4.Invoke(T1 inp)
+[xUnit.net 00:00:01.46]            at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+[xUnit.net 00:00:01.46]            at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+[xUnit.net 00:00:01.46]            at System.Lazy`1.CreateValue()
+[xUnit.net 00:00:01.46]         C:\Users\kurts\Projects\FsCheck\src\FsCheck\Testable.fs(156,0): at FsCheck.Testable.Prop.safeForce[a](Lazy`1 body)
+[xUnit.net 00:00:01.47]       FsCheck.Xunit.PropertyFailedException : 
+[xUnit.net 00:00:01.47]       Falsifiable, after 1 test (0 shrinks) (4313137951542296336,1970523518094544407). 
+[xUnit.net 00:00:01.47]       Last step was invoked with size of 2 and seed of (2731955681659794152,4443954899397619629):
+[xUnit.net 00:00:01.47]       Original:
+[xUnit.net 00:00:01.47]       (Library_Book_Borrowing_System.Domain.Book, PositiveInt 1)
+[xUnit.net 00:00:01.47]       
+[xUnit.net 00:00:01.47]       ---- System.InvalidOperationException : No copies available
+[xUnit.net 00:00:01.47]       Stack Trace:
+[xUnit.net 00:00:01.47]         
+[xUnit.net 00:00:01.47]         ----- Inner Stack Trace -----
+[xUnit.net 00:00:01.47]         /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Domain/Book.cs(30,0): at Library_Book_Borrowing_System.Domain.Book.Borrow()
+[xUnit.net 00:00:01.47]         /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Tests/Properties/BookProperties.cs(55,0): at Library_Book_Borrowing_System.Tests.Properties.BookProperties.Extra_copies_increase_availability_by_same_amount(Book source, PositiveInt extra)
+[xUnit.net 00:00:01.47]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+[xUnit.net 00:00:01.47]            at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+[xUnit.net 00:00:01.47]         --- End of stack trace from previous location ---
+[xUnit.net 00:00:01.47]         C:\Users\kurts\Projects\FsCheck\src\FsCheck\Runner.fs(595,0): at FsCheck.Runner.invokeAndThrowInner@592-1.Invoke(Object[] o)
+[xUnit.net 00:00:01.47]         D:\workspace\_work\1\s\src\fsharp\FSharp.Core\reflect.fs(986,0): at <StartupCode$FSharp-Core>.$Reflect.Invoke@986-4.Invoke(T1 inp)
+[xUnit.net 00:00:01.47]            at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+[xUnit.net 00:00:01.47]            at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+[xUnit.net 00:00:01.47]            at System.Lazy`1.CreateValue()
+[xUnit.net 00:00:01.47]         C:\Users\kurts\Projects\FsCheck\src\FsCheck\Testable.fs(156,0): at FsCheck.Testable.Prop.safeForce[a](Lazy`1 body)
+[xUnit.net 00:00:01.47]   Finished:    Library Book Borrowing System
+  Failed Library_Book_Borrowing_System.Tests.Properties.UserProperties.Service_borrow_matches_direct_borrow [1 ms]
+  Error Message:
+   FsCheck.Xunit.PropertyFailedException : 
+Falsifiable, after 3 tests (0 shrinks) (1739976359074104932,6137153708525940789). 
+Last step was invoked with size of 4 and seed of (5279120809306411642,11280650634372315221).
+Replay directly at failing step with (5279120809306411642,11280650634372315221,4).
+Original:
+(Library_Book_Borrowing_System.Domain.Book,
+ Library_Book_Borrowing_System.Domain.User, [||])
+
+---- System.InvalidOperationException : No copies available
+  Stack Trace:
+  
+----- Inner Stack Trace -----
+   at Library_Book_Borrowing_System.Domain.Book.Borrow() in /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Domain/Book.cs:line 30
+   at Library_Book_Borrowing_System.Domain.LibraryService.BorrowBook(Guid userId, String isbn) in /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Domain/LibraryService.cs:line 23
+   at Library_Book_Borrowing_System.Tests.Properties.UserProperties.Service_borrow_matches_direct_borrow(Book source, User reader, Boolean[] history) in /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Tests/Properties/UserProperties.cs:line 58
+   at InvokeStub_UserProperties.Service_borrow_matches_direct_borrow(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+--- End of stack trace from previous location ---
+   at FsCheck.Runner.invokeAndThrowInner@592-1.Invoke(Object[] o) in C:\Users\kurts\Projects\FsCheck\src\FsCheck\Runner.fs:line 595
+   at <StartupCode$FSharp-Core>.$Reflect.Invoke@986-4.Invoke(T1 inp) in D:\workspace\_work\1\s\src\fsharp\FSharp.Core\reflect.fs:line 986
+   at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+   at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+   at System.Lazy`1.CreateValue()
+   at FsCheck.Testable.Prop.safeForce[a](Lazy`1 body) in C:\Users\kurts\Projects\FsCheck\src\FsCheck\Testable.fs:line 156
+  Passed Library_Book_Borrowing_System.Tests.Properties.ErrorProperties.Creating_book_without_copies_throws [19 ms]
+  Failed Library_Book_Borrowing_System.Tests.Properties.ErrorProperties.Returning_book_of_another_user_throws [< 1 ms]
+  Error Message:
+   FsCheck.Xunit.PropertyFailedException : 
+Falsifiable, after 1 test (0 shrinks) (18261716074701908226,12588542985067714823). 
+Last step was invoked with size of 2 and seed of (9002263800527743317,8850623252494806081):
+Original:
+(Library_Book_Borrowing_System.Domain.Book,
+ Library_Book_Borrowing_System.Domain.User,
+ Library_Book_Borrowing_System.Domain.User)
+
+---- System.InvalidOperationException : No copies available
+  Stack Trace:
+  
+----- Inner Stack Trace -----
+   at Library_Book_Borrowing_System.Domain.Book.Borrow() in /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Domain/Book.cs:line 30
+   at Library_Book_Borrowing_System.Domain.LibraryService.BorrowBook(Guid userId, String isbn) in /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Domain/LibraryService.cs:line 23
+   at Library_Book_Borrowing_System.Tests.Properties.ErrorProperties.Returning_book_of_another_user_throws(Book source, User first, User second) in /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Tests/Properties/ErrorProperties.cs:line 61
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+--- End of stack trace from previous location ---
+   at FsCheck.Runner.invokeAndThrowInner@592-1.Invoke(Object[] o) in C:\Users\kurts\Projects\FsCheck\src\FsCheck\Runner.fs:line 595
+   at <StartupCode$FSharp-Core>.$Reflect.Invoke@986-4.Invoke(T1 inp) in D:\workspace\_work\1\s\src\fsharp\FSharp.Core\reflect.fs:line 986
+   at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+   at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+   at System.Lazy`1.CreateValue()
+   at FsCheck.Testable.Prop.safeForce[a](Lazy`1 body) in C:\Users\kurts\Projects\FsCheck\src\FsCheck\Testable.fs:line 156
+  Failed Library_Book_Borrowing_System.Tests.Properties.BookProperties.Borrowing_every_copy_does_not_throw [40 ms]
+  Error Message:
+   FsCheck.Xunit.PropertyFailedException : 
+Falsifiable, after 1 test (0 shrinks) (12362712396470609584,3321367508327258355). 
+Last step was invoked with size of 2 and seed of (1265980030090110529,10416077208504289779):
+Original:
+Library_Book_Borrowing_System.Domain.Book
+
+---- Did not expect any exception, but found System.InvalidOperationException: No copies available
+   at Library_Book_Borrowing_System.Domain.Book.Borrow() in /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Domain/Book.cs:line 30
+   at Library_Book_Borrowing_System.Tests.Properties.BookProperties.<>c__DisplayClass1_0.<Borrowing_every_copy_does_not_throw>b__0() in /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Tests/Properties/BookProperties.cs:line 39
+   at FluentAssertions.Specialized.ActionAssertions.InvokeSubject()
+   at FluentAssertions.Specialized.DelegateAssertions`2.InvokeSubjectWithInterception().
+  Stack Trace:
+  
+----- Inner Stack Trace -----
+   at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.TestFrameworkProvider.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)
+   at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)
+   at FluentAssertions.Execution.AssertionScope.FailWith(String message, Object[] args)
+   at FluentAssertions.Specialized.DelegateAssertionsBase`2.NotThrowInternal(Exception exception, String because, Object[] becauseArgs)
+   at FluentAssertions.Specialized.DelegateAssertions`2.NotThrow(String because, Object[] becauseArgs)
+   at Library_Book_Borrowing_System.Tests.Properties.BookProperties.Borrowing_every_copy_does_not_throw(Book source) in /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Tests/Properties/BookProperties.cs:line 43
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+--- End of stack trace from previous location ---
+   at FsCheck.Runner.invokeAndThrowInner@592-1.Invoke(Object[] o) in C:\Users\kurts\Projects\FsCheck\src\FsCheck\Runner.fs:line 595
+   at <StartupCode$FSharp-Core>.$Reflect.Invoke@986-4.Invoke(T1 inp) in D:\workspace\_work\1\s\src\fsharp\FSharp.Core\reflect.fs:line 986
+   at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+   at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+   at System.Lazy`1.CreateValue()
+   at FsCheck.Testable.Prop.safeForce[a](Lazy`1 body) in C:\Users\kurts\Projects\FsCheck\src\FsCheck\Testable.fs:line 156
+  Failed Library_Book_Borrowing_System.Tests.Properties.BookProperties.Extra_copies_increase_availability_by_same_amount [3 ms]
+  Error Message:
+   FsCheck.Xunit.PropertyFailedException : 
+Falsifiable, after 1 test (0 shrinks) (4313137951542296336,1970523518094544407). 
+Last step was invoked with size of 2 and seed of (2731955681659794152,4443954899397619629):
+Original:
+(Library_Book_Borrowing_System.Domain.Book, PositiveInt 1)
+
+---- System.InvalidOperationException : No copies available
+  Stack Trace:
+  
+----- Inner Stack Trace -----
+   at Library_Book_Borrowing_System.Domain.Book.Borrow() in /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Domain/Book.cs:line 30
+   at Library_Book_Borrowing_System.Tests.Properties.BookProperties.Extra_copies_increase_availability_by_same_amount(Book source, PositiveInt extra) in /home/runner/work/Library-Book-Borrowing-System/Library-Book-Borrowing-System/Tests/Properties/BookProperties.cs:line 55
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+--- End of stack trace from previous location ---
+   at FsCheck.Runner.invokeAndThrowInner@592-1.Invoke(Object[] o) in C:\Users\kurts\Projects\FsCheck\src\FsCheck\Runner.fs:line 595
+   at <StartupCode$FSharp-Core>.$Reflect.Invoke@986-4.Invoke(T1 inp) in D:\workspace\_work\1\s\src\fsharp\FSharp.Core\reflect.fs:line 986
+   at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+   at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+   at System.Lazy`1.CreateValue()
+   at FsCheck.Testable.Prop.safeForce[a](Lazy`1 body) in C:\Users\kurts\Projects\FsCheck\src\FsCheck\Testable.fs:line 156
+
+Total tests: 12
+     Passed: 4
+     Failed: 8
+ Total time: 1.7067 Seconds
+[xUnit.net 00:00:01.42]     Library_Book_Borrowing_System.Tests.Properties.UserProperties.Order_of_readers_does_not_matter [FAIL]
+[xUnit.net 00:00:01.43]     Library_Book_Borrowing_System.Tests.Properties.ErrorProperties.Borrow_without_available_copies_throws [FAIL]
+[xUnit.net 00:00:01.43]     Library_Book_Borrowing_System.Tests.Properties.BookProperties.Borrow_then_return_restores_available_copies [FAIL]
+[xUnit.net 00:00:01.43]     Library_Book_Borrowing_System.Tests.Properties.UserProperties.Borrow_then_return_restores_user_list [FAIL]
+[xUnit.net 00:00:01.45]     Library_Book_Borrowing_System.Tests.Properties.UserProperties.Service_borrow_matches_direct_borrow [FAIL]
+[xUnit.net 00:00:01.45]     Library_Book_Borrowing_System.Tests.Properties.ErrorProperties.Returning_book_of_another_user_throws [FAIL]
+[xUnit.net 00:00:01.46]     Library_Book_Borrowing_System.Tests.Properties.BookProperties.Borrowing_every_copy_does_not_throw [FAIL]
+[xUnit.net 00:00:01.47]     Library_Book_Borrowing_System.Tests.Properties.BookProperties.Extra_copies_increase_availability_by_same_amount [FAIL]
+Test Run Failed.
